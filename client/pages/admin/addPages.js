@@ -24,7 +24,7 @@ function AddPages() {
     // console.log(data)
     try {
       const response = await axios.post(
-        "http://localhost:4800/api/v1/pages",
+        `${process.env.api}/pages`,
         data
       );
       console.log(response.data);
@@ -116,7 +116,7 @@ function AddPages() {
                     htmlFor="page-route"
                     className="block text-sm font-medium text-black-300"
                   >
-                    Parent
+                    Sub Header
                   </label>
                   <div className="mt-1">
                     <input
@@ -149,7 +149,7 @@ function AddPages() {
                     placeholder="Space to write the content of the page"
                     rows="5"
                     // cols="100"
-                    className="border-gray-300 h-96 px-2 border-2 focus:ring-indigo-500 py-2 text-black focus:border-indigo-500 block w-full shadow-sm sm:text-sm  rounded-md"
+                    className="border-gray-300 h-80 px-2 border-2 focus:ring-indigo-500 py-2 text-black focus:border-indigo-500 block w-full shadow-sm sm:text-sm  rounded-md"
                   ></textarea>
                 </div>
               </div>
